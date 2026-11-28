@@ -122,5 +122,67 @@
         "note": "January 2022 guidance on collecting, moderating and publishing feedback. The source-to-claim exercise and fictional packet above are this journal's teaching method, not FTC examples or findings about a company."
       }
     ]
+  },
+  "source-traceability": {
+    "heading": "Build a claim-to-source review record",
+    "intro": "Create one row for each claim so another reviewer can find the same record and see what it supports.",
+    "sections": [
+      {
+        "heading": "Record the claim and the evidence separately",
+        "paragraphs": [
+          "Capture the exact wording, where it appeared, the date it was observed and which period it describes. Record the source document and location within it. Check whether the source reports a direct observation, repeats someone else’s account, or gives a projection."
+        ]
+      },
+      {
+        "heading": "Work through an apparent match",
+        "paragraphs": [
+          "A fictional summary shows $14,000 earned in June. A statement shows $14,000 deposited from June 28 through July 5. The amounts match, but the statement alone leaves the booking period unresolved. Record the date mismatch and request the reservation ledger before linking the claim to that deposit."
+        ]
+      },
+      {
+        "heading": "Close the review with a narrow finding",
+        "paragraphs": [
+          "Write down which part of the claim the source supports and what still needs a record. Retain the version you used so later edits do not silently replace the basis for the finding. Keep nonpublic source files in the approved evidence system."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bnb-accelerator-review-journal.vercel.app/library/reporting-period/",
+        "label": "Reporting-period worksheet",
+        "note": "Continue with the companion worksheet for this part of the review."
+      }
+    ]
+  },
+  "reporting-period": {
+    "heading": "Reconcile reporting periods before comparing results",
+    "intro": "Keep booking, stay, and payout dates distinct when reviewing a figure.",
+    "sections": [
+      {
+        "heading": "Name the date basis",
+        "paragraphs": [
+          "List which date controls each total. A stay report can recognize booked nights during a period while a payout report groups funds by deposit date."
+        ]
+      },
+      {
+        "heading": "Test a period boundary",
+        "paragraphs": [
+          "A fictional stay runs June 29 through July 3 with four room nights at $150 each. Two nights fall in June and two in July, yielding $300 in each month under a nightly allocation. If the $600 room amount is paid out in July, the June stay allocation can still be $300. Record that treatment before comparing monthly figures."
+        ]
+      },
+      {
+        "heading": "Keep the calculation reproducible",
+        "paragraphs": [
+          "Save the date range, time zone, source report, allocation method and exceptions such as refunds or changes. If you cannot reconcile an amount to a period, keep it outside the comparison and request the missing detail."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bnb-accelerator-review-journal.vercel.app/library/source-traceability/",
+        "label": "Claim-to-source review record",
+        "note": "Continue with the companion worksheet for this part of the review."
+      }
+    ]
   }
 }
